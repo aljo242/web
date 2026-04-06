@@ -47,7 +47,7 @@
     "@types/react-dom": "^18.0.8",
     "@typescript-eslint/eslint-plugin": "^5.41.0",
     "@typescript-eslint/parser": "^5.41.0",
-    "@vitejs/plugin-react": "^2.2.0",
+    "@vitejs/plugin-react": "^6.0.1",
     "autoprefixer": "^10.4.13",
     "eslint": "^8.26.0",
     "eslint-config-prettier": "^8.5.0",
@@ -60,7 +60,7 @@
     "postcss": "^8.4.18",
     "prettier": "^2.7.1",
     "typescript": "^4.8.4",
-    "vite": "^3.2.1",
+    "vite": "^8.0.5",
     "vite-plugin-dts": "^1.6.6"
   },
   "dependencies": {
